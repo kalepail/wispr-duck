@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Install and Troubleshoot WisprDuck on macOS</title>
+    <meta name="description" content="Install WisprDuck from GitHub on macOS, grant microphone and system audio permissions, and fix common audio ducking problems." />
+    <link rel="canonical" href="https://wisprduck.com/install/" />
+    <link rel="icon" href="/duck-foot.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#0a1a0a" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="stylesheet" href="/src/index.css" />
+  </head>
+  <body>
+    <main class="mx-auto max-w-3xl px-5 py-10 leading-relaxed sm:px-8 sm:py-16 [&_a]:text-pixel-green [&_a]:underline [&_a]:underline-offset-4">
+      <nav aria-label="Home" class="mb-8">
+        <a href="/">WisprDuck home</a>
+      </nav>
+      <h1 class="mb-4 text-3xl font-bold leading-tight text-pixel-green sm:text-4xl">Install and troubleshoot WisprDuck on macOS</h1>
+      <p class="mb-8 text-ink-2">WisprDuck lowers the volume of selected apps while your microphone is in use. It requires macOS 14.2 (Sonoma) or later and runs on both Apple silicon and Intel Macs.</p>
+
+      <section aria-labelledby="install" class="mb-8">
+        <h2 id="install" class="mb-3 text-2xl font-bold text-pixel-orange">Install WisprDuck</h2>
+        <ol class="list-decimal space-y-2 pl-6">
+          <li>Open the <a href="https://github.com/kalepail/wispr-duck/releases/latest">latest WisprDuck release on GitHub</a> and download the <code>WisprDuck-…zip</code> app archive under <strong>Assets</strong>.</li>
+          <li>If Finder hasn’t already extracted the archive, double-click it. Drag <strong>WisprDuck.app</strong> into <strong>Applications</strong>.</li>
+          <li>Open WisprDuck from Applications. The published app is signed and notarized. If macOS asks whether to open an app downloaded from the internet, choose <strong>Open</strong>.</li>
+          <li>In the welcome window, click <strong>Allow Microphone</strong>, then <strong>Allow System Audio Recording</strong>, and approve both macOS prompts. Audio-only access is sufficient. Click <strong>Get Quacking</strong> and look for the duck foot in the menu bar.</li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="test" class="mb-8">
+        <h2 id="test" class="mb-3 text-2xl font-bold text-pixel-orange">Test audio ducking</h2>
+        <p>Open the duck foot menu and turn on <strong>Enable Monitoring</strong>. Play music in Spotify, then dictate in Wispr Flow. Both are selected by default on a fresh install. The music should get quieter while Wispr Flow uses the mic and fade back up when it stops.</p>
+      </section>
+
+      <section aria-labelledby="troubleshoot" class="space-y-5 border-t-2 border-hunter-border pt-6">
+        <h2 id="troubleshoot" class="text-2xl font-bold text-pixel-orange">Troubleshoot WisprDuck</h2>
+        <div>
+          <h3 class="mb-1 text-lg font-semibold">WisprDuck won’t open</h3>
+          <p>Check your macOS version in <strong>Apple menu → About This Mac</strong> and download a fresh copy of the app archive from the official GitHub release. If macOS still blocks it, check <a href="https://support.apple.com/en-us/102445">Apple’s guide to macOS app alerts</a> for the exact message.</p>
+        </div>
+        <div>
+          <h3 class="mb-1 text-lg font-semibold">The permission prompt is missing or was denied</h3>
+          <p>Open <strong>System Settings → Privacy &amp; Security</strong>. Enable WisprDuck under <strong>Microphone</strong> and <strong>Screen &amp; System Audio Recording</strong>. Choose the audio-only option if available, and reopen WisprDuck if macOS asks. See Apple’s guides to <a href="https://support.apple.com/guide/mac-help/mchla1b1e1fe/mac">microphone access</a> and <a href="https://support.apple.com/guide/mac-help/mchld6aa7d23/mac">screen and system audio access</a>.</p>
+        </div>
+        <div>
+          <h3 class="mb-1 text-lg font-semibold">Audio stays at full volume</h3>
+          <p>Check that <strong>Enable Monitoring</strong> is on and <strong>Duck Level</strong> is below 100%. With <strong>Trigger All Apps</strong> off, use the mic in your dictation or call app so it appears in the trigger list, then enable it there. With <strong>Duck All Apps</strong> off, start playback in the app you want to quiet and enable it in the duck target list.</p>
+        </div>
+        <div>
+          <h3 class="mb-1 text-lg font-semibold">Granola doesn’t trigger ducking, or a call gets quieter</h3>
+          <p>Turn on <strong>Voice typing</strong> in Granola and dictate once, then select <strong>Granola</strong> in WisprDuck’s trigger list. Granola also keeps the mic active while transcribing meetings. To keep a meeting at full volume, turn off <strong>Duck All Apps</strong> and deselect the meeting app or its browser from your duck targets.</p>
+        </div>
+        <p>Still stuck? <a href="https://github.com/kalepail/wispr-duck/issues">Report an issue on GitHub</a> with your macOS version, WisprDuck version, and the apps involved.</p>
+      </section>
+    </main>
+  </body>
+</html>

@@ -447,6 +447,10 @@ function Download() {
         </Button>
 
         <p className="text-sm text-ink-3 mt-6">
+          <a href="/install/" className="text-ink-2 underline underline-offset-4 decoration-ink-3 hover:text-pixel-green hover:decoration-pixel-green">
+            Install guide
+          </a>
+          {' · '}
           <a href={RELEASE_NOTES_URL} target="_blank" rel="noopener noreferrer" className="text-ink-2 underline underline-offset-4 decoration-ink-3 hover:text-pixel-green hover:decoration-pixel-green">
             {`What’s new in ${VERSION}`}
           </a>
