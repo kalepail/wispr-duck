@@ -5,23 +5,156 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Install and Troubleshoot WisprDuck on macOS</title>
     <meta name="description" content="Install WisprDuck from GitHub on macOS, grant microphone and system audio permissions, and fix common audio ducking problems." />
+    <meta name="author" content="Tyler van der Hoeven" />
     <link rel="canonical" href="https://wisprduck.com/install/" />
     <link rel="icon" href="/duck-foot.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="theme-color" content="#0a1a0a" />
     <meta name="color-scheme" content="dark" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Install and Troubleshoot WisprDuck on macOS" />
+    <meta property="og:description" content="Install WisprDuck from GitHub on macOS, grant microphone and system audio permissions, and fix common audio ducking problems." />
+    <meta property="og:image" content="https://wisprduck.com/banner-fun-3.jpeg" />
+    <meta property="og:image:width" content="1408" />
+    <meta property="og:image:height" content="768" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:alt" content="WisprDuck retro pixel art banner showing a duck with headphones in four scenes: installing, loading mic, ready to play, and press start to install." />
+    <meta property="og:url" content="https://wisprduck.com/install/" />
+    <meta property="og:site_name" content="WisprDuck" />
+    <meta property="og:locale" content="en_US" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@kalepail" />
+    <meta name="twitter:creator" content="@kalepail" />
+    <meta name="twitter:title" content="Install and Troubleshoot WisprDuck on macOS" />
+    <meta name="twitter:description" content="Install WisprDuck from GitHub on macOS, grant microphone and system audio permissions, and fix common audio ducking problems." />
+    <meta name="twitter:image" content="https://wisprduck.com/banner-fun-3.jpeg" />
+    <meta name="twitter:image:alt" content="WisprDuck retro pixel art banner showing a duck with headphones in four scenes: installing, loading mic, ready to play, and press start to install." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/src/index.css" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Install WisprDuck on macOS",
+  "description": "Download WisprDuck from GitHub, move it to Applications, grant microphone and system audio permissions, and test audio ducking.",
+  "url": "https://wisprduck.com/install/",
+  "image": "https://wisprduck.com/banner-fun-3.jpeg",
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Mac running macOS 14.2 (Sonoma) or later"
+    }
+  ],
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Download the app",
+      "text": "Open the latest WisprDuck release on GitHub and download the WisprDuck zip app archive under Assets.",
+      "url": "https://wisprduck.com/install/#install"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Move it to Applications",
+      "text": "If Finder hasn't already extracted the archive, double-click it. Drag WisprDuck.app into Applications.",
+      "url": "https://wisprduck.com/install/#install"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Open WisprDuck",
+      "text": "Open WisprDuck from Applications. The published app is signed and notarized. If macOS asks whether to open an app downloaded from the internet, choose Open.",
+      "url": "https://wisprduck.com/install/#install"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Grant permissions",
+      "text": "In the welcome window, click Allow Microphone, then Allow System Audio Recording, and approve both macOS prompts. Click Get Quacking and look for the duck foot in the menu bar.",
+      "url": "https://wisprduck.com/install/#install"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Test audio ducking",
+      "text": "Open the duck foot menu and turn on Enable Monitoring. Play music in Spotify, then dictate in Wispr Flow. The music should get quieter while Wispr Flow uses the mic and fade back up when it stops.",
+      "url": "https://wisprduck.com/install/#test"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What if WisprDuck won't open?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check your macOS version in Apple menu → About This Mac (WisprDuck needs macOS 14.2 or later) and download a fresh copy of the app archive from the official GitHub release. If macOS still blocks it, check Apple's guide to macOS app alerts for the exact message."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if the WisprDuck permission prompt is missing or was denied?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open System Settings → Privacy & Security. Enable WisprDuck under Microphone and Screen & System Audio Recording. Choose the audio-only option if available, and reopen WisprDuck if macOS asks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does audio stay at full volume with WisprDuck running?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check that Enable Monitoring is on and Duck Level is below 100%. With Trigger All Apps off, use the mic in your dictation or call app so it appears in the trigger list, then enable it there. With Duck All Apps off, start playback in the app you want to quiet and enable it in the duck target list."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why doesn't Granola trigger ducking, or why does a call get quieter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Turn on Voice typing in Granola and dictate once, then select Granola in WisprDuck's trigger list. Granola also keeps the mic active while transcribing meetings. To keep a meeting at full volume, turn off Duck All Apps and deselect the meeting app or its browser from your duck targets."
+      }
+    }
+  ]
+}
+    </script>
   </head>
   <body>
-    <main class="mx-auto max-w-3xl px-5 py-10 leading-relaxed sm:px-8 sm:py-16 [&_a]:text-pixel-green [&_a]:underline [&_a]:underline-offset-4">
-      <nav aria-label="Home" class="mb-8">
-        <a href="/">WisprDuck home</a>
+    <a href="#main" class="skip-link">Skip to main content</a>
+    <header class="sticky top-0 z-40 bg-hunter-dark/90 backdrop-blur-sm border-b-2 border-hunter-border">
+      <nav class="max-w-6xl mx-auto px-5 sm:px-6 h-16 flex items-center justify-between gap-4" aria-label="Main navigation">
+        <a href="/" class="flex items-center gap-2.5 min-w-0 py-2 select-none" aria-label="WisprDuck home">
+          <svg class="w-7 h-7 text-pixel-green shrink-0" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><mask id="duck-foot-cutout-header"><path d="M 100,195 C 85,168 28,95 8,30 C 2,16 8,12 16,20 C 28,35 45,52 56,64 C 64,72 74,72 84,60 C 90,46 95,22 100,4 C 105,22 110,46 116,60 C 126,72 136,72 144,64 C 155,52 172,35 184,20 C 192,12 198,16 192,30 C 172,95 115,168 100,195 Z" fill="white"/><path d="M 100,158 C 90,125 78,92 64,68" stroke="black" stroke-width="5" stroke-linecap="round"/><path d="M 100,158 C 110,125 122,92 136,68" stroke="black" stroke-width="5" stroke-linecap="round"/></mask></defs><path d="M 100,195 C 85,168 28,95 8,30 C 2,16 8,12 16,20 C 28,35 45,52 56,64 C 64,72 74,72 84,60 C 90,46 95,22 100,4 C 105,22 110,46 116,60 C 126,72 136,72 144,64 C 155,52 172,35 184,20 C 192,12 198,16 192,30 C 172,95 115,168 100,195 Z" fill="currentColor" mask="url(#duck-foot-cutout-header)"/></svg>
+          <span class="font-pixel text-sm text-pixel-green tracking-wide">WISPRDUCK</span>
+        </a>
+        <div class="flex items-center gap-4 sm:gap-6">
+          <a href="/" class="font-pixel text-[10px] text-pixel-green/70 hover:text-pixel-green tracking-wide py-3 select-none hidden min-[400px]:block">HOME</a>
+          <a href="/#download" class="font-pixel text-[10px] text-pixel-green/70 hover:text-pixel-green tracking-wide py-3 select-none">DOWNLOAD</a>
+          <a href="https://github.com/kalepail/wispr-duck" class="text-pixel-green/70 hover:text-pixel-green p-2.5 -m-0.5" aria-label="WisprDuck on GitHub" title="WisprDuck on GitHub">
+            <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          </a>
+        </div>
       </nav>
-      <h1 class="mb-4 text-3xl font-bold leading-tight text-pixel-green sm:text-4xl">Install and troubleshoot WisprDuck on macOS</h1>
+    </header>
+    <main id="main" class="mx-auto max-w-3xl px-5 py-10 leading-relaxed sm:px-8 sm:py-16 [&_a]:text-pixel-green [&_a]:underline [&_a]:underline-offset-4">
+      <h1 class="mb-6 font-pixel text-lg leading-relaxed text-pixel-green text-glow-green sm:text-2xl">Install and troubleshoot WisprDuck on macOS</h1>
       <p class="mb-8 text-ink-2">WisprDuck lowers the volume of selected apps while your microphone is in use. It requires macOS 14.2 (Sonoma) or later and runs on both Apple silicon and Intel Macs.</p>
 
       <section aria-labelledby="install" class="mb-8">
-        <h2 id="install" class="mb-3 text-2xl font-bold text-pixel-orange">Install WisprDuck</h2>
+        <h2 id="install" class="mb-4 font-pixel text-sm leading-relaxed text-pixel-orange sm:text-base">Install WisprDuck</h2>
         <ol class="list-decimal space-y-2 pl-6">
           <li>Open the <a href="https://github.com/kalepail/wispr-duck/releases/latest">latest WisprDuck release on GitHub</a> and download the <code>WisprDuck-…zip</code> app archive under <strong>Assets</strong>.</li>
           <li>If Finder hasn’t already extracted the archive, double-click it. Drag <strong>WisprDuck.app</strong> into <strong>Applications</strong>.</li>
@@ -31,12 +164,12 @@
       </section>
 
       <section aria-labelledby="test" class="mb-8">
-        <h2 id="test" class="mb-3 text-2xl font-bold text-pixel-orange">Test audio ducking</h2>
+        <h2 id="test" class="mb-4 font-pixel text-sm leading-relaxed text-pixel-orange sm:text-base">Test audio ducking</h2>
         <p>Open the duck foot menu and turn on <strong>Enable Monitoring</strong>. Play music in Spotify, then dictate in Wispr Flow. Both are selected by default on a fresh install. The music should get quieter while Wispr Flow uses the mic and fade back up when it stops.</p>
       </section>
 
       <section aria-labelledby="troubleshoot" class="space-y-5 border-t-2 border-hunter-border pt-6">
-        <h2 id="troubleshoot" class="text-2xl font-bold text-pixel-orange">Troubleshoot WisprDuck</h2>
+        <h2 id="troubleshoot" class="font-pixel text-sm leading-relaxed text-pixel-orange sm:text-base">Troubleshoot WisprDuck</h2>
         <div>
           <h3 class="mb-1 text-lg font-semibold">WisprDuck won’t open</h3>
           <p>Check your macOS version in <strong>Apple menu → About This Mac</strong> and download a fresh copy of the app archive from the official GitHub release. If macOS still blocks it, check <a href="https://support.apple.com/en-us/102445">Apple’s guide to macOS app alerts</a> for the exact message.</p>
@@ -56,5 +189,18 @@
         <p>Still stuck? <a href="https://github.com/kalepail/wispr-duck/issues">Report an issue on GitHub</a> with your macOS version, WisprDuck version, and the apps involved.</p>
       </section>
     </main>
+    <footer class="border-t-2 border-hunter-border py-8 sm:py-10 px-5 sm:px-6 bg-hunter-dark">
+      <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 sm:gap-6">
+        <a href="/" class="flex items-center gap-2.5 min-w-0 select-none">
+          <svg class="w-5 h-5 text-pixel-green/70 shrink-0" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><mask id="duck-foot-cutout-footer"><path d="M 100,195 C 85,168 28,95 8,30 C 2,16 8,12 16,20 C 28,35 45,52 56,64 C 64,72 74,72 84,60 C 90,46 95,22 100,4 C 105,22 110,46 116,60 C 126,72 136,72 144,64 C 155,52 172,35 184,20 C 192,12 198,16 192,30 C 172,95 115,168 100,195 Z" fill="white"/><path d="M 100,158 C 90,125 78,92 64,68" stroke="black" stroke-width="5" stroke-linecap="round"/><path d="M 100,158 C 110,125 122,92 136,68" stroke="black" stroke-width="5" stroke-linecap="round"/></mask></defs><path d="M 100,195 C 85,168 28,95 8,30 C 2,16 8,12 16,20 C 28,35 45,52 56,64 C 64,72 74,72 84,60 C 90,46 95,22 100,4 C 105,22 110,46 116,60 C 126,72 136,72 144,64 C 155,52 172,35 184,20 C 192,12 198,16 192,30 C 172,95 115,168 100,195 Z" fill="currentColor" mask="url(#duck-foot-cutout-footer)"/></svg>
+          <span class="font-pixel text-[10px] text-ink-3 tracking-wider">WISPRDUCK</span>
+        </a>
+        <nav aria-label="Footer links" class="flex flex-wrap items-center justify-center gap-x-6">
+          <a href="/" class="flex items-center gap-2 text-ink-3 hover:text-pixel-green py-3 select-none font-pixel text-[10px] tracking-wider">HOME</a>
+          <a href="https://x.com/kalepail" class="flex items-center gap-2 text-ink-3 hover:text-pixel-green py-3 select-none font-pixel text-[10px] tracking-wider">@KALEPAIL</a>
+          <a href="https://github.com/kalepail/wispr-duck" class="flex items-center gap-2 text-ink-3 hover:text-pixel-green py-3 select-none font-pixel text-[10px] tracking-wider">SOURCE</a>
+        </nav>
+      </div>
+    </footer>
   </body>
 </html>
