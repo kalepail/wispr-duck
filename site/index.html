@@ -9,7 +9,7 @@
     <title>WisprDuck — Automatic Audio Ducking for macOS</title>
     <meta name="description" content="WisprDuck is a lightweight macOS menu bar utility that automatically reduces background audio volume when your microphone is active. Built for Wispr Flow, works with Granola Voice Typing, and fits video calls and screen recordings. Per-app trigger and duck target controls." />
     <meta name="keywords" content="WisprDuck, macOS, audio ducking, microphone, volume control, menu bar, Wispr Flow, voice-to-text, video calls, per-app triggers, Core Audio" />
-    <meta name="author" content="Kale Pale" />
+    <meta name="author" content="Tyler van der Hoeven" />
     <meta name="robots" content="index, follow" />
 
     <meta property="og:type" content="website" />
@@ -60,7 +60,7 @@
       },
       "author": {
         "@type": "Person",
-        "name": "Kale Pale",
+        "name": "Tyler van der Hoeven",
         "url": "https://x.com/kalepail"
       },
       "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -111,10 +111,14 @@
     </script>
   </head>
   <body>
-    <div id="root"></div>
-    <nav aria-label="Support" class="border-t-2 border-hunter-border px-5 py-5 text-center text-sm">
-      <a href="/install/" class="text-ink-2 underline underline-offset-4 hover:text-pixel-green">Install and troubleshoot WisprDuck</a>
-    </nav>
+    <div id="root">
+      <!-- Static fallback for crawlers and no-JS visitors. React replaces it on mount. -->
+      <main class="mx-auto max-w-3xl px-5 py-10 text-ink-2">
+        <h1 class="mb-4 font-pixel text-pixel-green">WisprDuck</h1>
+        <p class="mb-4">Automatic audio ducking for macOS. WisprDuck lowers background audio while your microphone is in use. Free and open source, for macOS 14.2 or later.</p>
+        <p><a href="/install/" class="underline underline-offset-4 hover:text-pixel-green">Install and troubleshoot WisprDuck</a> · <a href="https://github.com/kalepail/wispr-duck/releases/latest" class="underline underline-offset-4 hover:text-pixel-green">Download from GitHub</a></p>
+      </main>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

@@ -185,6 +185,7 @@ function Navbar() {
           <a href="#how-it-works" className={`${navLink} hidden sm:block`}>HOW IT WORKS</a>
           <a href="#features" className={`${navLink} hidden sm:block`}>FEATURES</a>
           <a href="#download" className={navLink}>DOWNLOAD</a>
+          <a href="/install/" className={`${navLink} hidden sm:block`}>INSTALL</a>
           <Separator orientation="vertical" className="h-5 bg-hunter-border hidden sm:block" />
           <div className="flex items-center gap-1 sm:gap-3">
             <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" className={iconLink} aria-label="WisprDuck on GitHub" title="WisprDuck on GitHub">
@@ -477,7 +478,10 @@ function Footer() {
           </span>
         </div>
 
-        <nav aria-label="Social links" className="flex items-center gap-6">
+        <nav aria-label="Footer links" className="flex flex-wrap items-center justify-center gap-x-6">
+          <a href="/install/" className={`${footerLink} font-pixel text-[10px] tracking-wider`}>
+            INSTALL GUIDE
+          </a>
           <a href={TWITTER_URL} target="_blank" rel="noopener noreferrer" className={footerLink}>
             <XIcon className="w-5 h-5 shrink-0" />
             <span className="font-pixel text-[10px] tracking-wider">@KALEPAIL</span>
